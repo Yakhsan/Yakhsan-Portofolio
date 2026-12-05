@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV - Yakhsan Raditya</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #e9edf2;
+      color: #263445;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 10pt;
+      line-height: 1.45;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 20px auto;
+      padding: 18mm 19mm;
+      background: #fff;
+      box-shadow: 0 4px 24px rgba(20, 40, 60, .12);
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      padding-bottom: 18px;
+      border-bottom: 3px solid #0563bb;
+    }
+
+    .portrait {
+      width: 130px;
+      height: 160px;
+      flex: 0 0 130px;
+      overflow: hidden;
+      border-radius: 3px;
+      border: 1px solid #d7dfe7;
+    }
+
+    .portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transform: scale(1.25);
+      transform-origin: center 60%;
+    }
+
+    h1 {
+      margin: 0;
+      color: #1c2f43;
+      font-size: 27pt;
+      letter-spacing: .2px;
+      line-height: 1.1;
+    }
+
+    .role {
+      margin: 7px 0 10px;
+      color: #0563bb;
+      font-size: 12pt;
+      font-weight: 700;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 16px;
+      color: #526273;
+      font-size: 9pt;
+    }
+
+    .contact a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    section {
+      margin-top: 17px;
+    }
+
+    h2 {
+      margin: 0 0 8px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #d9e3ed;
+      color: #0563bb;
+      font-size: 11pt;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .entry {
+      margin: 0 0 10px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-heading {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 10pt;
+      font-weight: 700;
+    }
+
+    .muted {
+      color: #647487;
+      font-size: 9pt;
+    }
+
+    ul {
+      margin: 5px 0 0;
+      padding-left: 17px;
+    }
+
+    li {
+      margin: 2px 0;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .skills span {
+      padding: 4px 9px;
+      border-radius: 12px;
+      background: #edf5fc;
+      color: #244e74;
+      font-size: 9pt;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="portrait">
+        <img src="assets/img/yakhsanfoto.jpeg" alt="Foto formal Yakhsan Raditya">
+      </div>
+      <div>
+        <h1>Yakhsan Raditya</h1>
+        <p class="role">Data Entry Specialist | Freelancer</p>
+        <div class="contact">
+          <a href="tel:+6287827733721">+62 878 2773 3721</a>
+          <a href="mailto:yakhsanraditya17@gmail.com">yakhsanraditya17@gmail.com</a>
+          <span>Bandung, Jawa Barat</span>
+          <a href="https://www.instagram.com/yakhsannn">Instagram: @yakhsannn</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profil</h2>
+      <p>Mahasiswa Teknik Informatika yang menawarkan jasa freelance data entry. Terampil mengelola dan merapikan data menggunakan Microsoft Excel dan Google Sheets, dengan perhatian pada akurasi, konsistensi format, dan ketepatan waktu. Siap membantu kebutuhan input data, pembersihan data, pengaturan spreadsheet, dan konversi file.</p>
+    </section>
+
+    <section>
+      <h2>Pendidikan</h2>
+      <div class="entry">
+        <div class="entry-heading">
+          <span>S1 Teknik Informatika</span>
+          <span class="muted">2024–2028</span>
+        </div>
+        <p class="muted">Universitas Komputer Indonesia (UNIKOM)</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Layanan Freelance</h2>
+      <div class="entry">
+        <div class="entry-heading">
+          <span>Freelance Data Entry</span>
+          <span class="muted">Berbasis proyek</span>
+        </div>
+        <ul>
+          <li>Input dan pemindahan data ke Microsoft Excel atau Google Sheets.</li>
+          <li>Pembersihan data: pemeriksaan duplikasi, data kosong, dan format yang tidak konsisten.</li>
+          <li>Perapian spreadsheet agar data mudah dibaca, disortir, dan dikelola.</li>
+          <li>Konversi file dan entri data ke basis data sesuai kebutuhan.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Proyek</h2>
+      <div class="entry">
+        <div class="entry-heading">
+          <span>Website Interface Replication</span>
+          <span class="muted">Figma</span>
+        </div>
+        <p>Membuat ulang tampilan antarmuka website sebagai proyek desain dan prototyping.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Keterampilan</h2>
+      <div class="skills">
+        <span>Microsoft Excel</span>
+        <span>Google Sheets</span>
+        <span>Data Entry</span>
+        <span>Data Cleaning</span>
+        <span>Spreadsheet Formatting</span>
+        <span>File Conversion</span>
+        <span>Database Entry</span>
+        <span>Figma</span>
+        <span>UI Prototyping</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
